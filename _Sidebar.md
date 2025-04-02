@@ -8,4 +8,4 @@
   - [MongoDB](Database-Providers-MongoDB)
   - [NHibernate](Database-Providers-NHibernate)
   - [Cosmos DB](Database-Providers-CosmosDB)
-- [Releases](Releases)
+- [Releases](Releases-History)
