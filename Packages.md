@@ -1,5 +1,3 @@
-# Packages
-
 | Package                                                                                                                                                | NuGet Version                                                                                                                                                                                                                      |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [FeatureManagement.Database.Abstractions](https://www.nuget.org/packages/FeatureManagement.Database.Abstractions/)                                     | [![NuGet Version](https://img.shields.io/nuget/v/FeatureManagement.Database.Abstractions.svg?style=flat)](https://www.nuget.org/packages/FeatureManagement.Database.Abstractions/)                                                 |

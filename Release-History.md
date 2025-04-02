@@ -1,5 +1,3 @@
-# Release History
-
 This page documents the release history of the .NET Feature Management Database packages.
 
 ## Current Version: v1.0.1

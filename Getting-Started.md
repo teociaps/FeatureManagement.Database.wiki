@@ -154,7 +154,7 @@ See the `FeatureCacheOptions` class for more cache-related settings.
 ## Next Steps
 
 - Learn how to [consume feature flags](Consumption) in your application
-- Explore the different [database providers](Database-Providers/Entity-Framework-Core)
+- Explore the different [database providers](Database-Providers-Entity-Framework-Core)
 - Check the available [packages](Packages)
 
 [Feature Management built-in filters]: https://learn.microsoft.com/azure/azure-app-configuration/feature-management-dotnet-reference#built-in-feature-filters

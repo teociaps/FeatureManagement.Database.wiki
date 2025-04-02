@@ -40,7 +40,7 @@ if (await featureManager.IsEnabledAsync("BetaFeature"))
 
 ## Getting Started
 
-See the [Getting Started](Getting-Started) guide for basic setup instructions and the [Database Providers](Database-Providers/Entity-Framework-Core) section for specific database integration details.
+See the [Getting Started](Getting-Started) guide for basic setup instructions and the [Database Providers](Database-Providers-Entity-Framework-Core) section for specific database integration details.
 
 See [Packages](Packages) for a complete list of available NuGet packages.
 
