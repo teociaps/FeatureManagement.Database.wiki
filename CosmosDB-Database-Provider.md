@@ -1,5 +1,3 @@
-# Azure Cosmos DB Integration
-
 For easy integration with Cosmos DB, you can use the `FeatureManagement.Database.CosmosDB` package.
 This package provides:
 
