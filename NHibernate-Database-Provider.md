@@ -1,4 +1,5 @@
 For easy integration with NHibernate, you can use the `FeatureManagement.Database.NHibernate` package.
+
 This package provides:
 
 - A default `FeatureStore` implementation of the `IFeatureStore` interface, which can be extended as needed.
@@ -171,4 +172,3 @@ public void ConfigureServices(IServiceCollection services)
     
     // Other service registrations...
 }
-```

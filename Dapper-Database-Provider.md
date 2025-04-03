@@ -1,4 +1,5 @@
 For easy integration with Dapper, you can use the `FeatureManagement.Database.Dapper` package.
+
 This package provides:
 
 - A default `FeatureStore` implementation of the `IFeatureStore` interface, which can be extended as needed.

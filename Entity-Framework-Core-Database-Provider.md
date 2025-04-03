@@ -1,3 +1,5 @@
+# Entity Framework Core Integration
+
 For easy integration with Entity Framework Core, you can use the `FeatureManagement.Database.EntityFrameworkCore` package.
 This package provides:
 
@@ -141,4 +143,3 @@ public void ConfigureServices(IServiceCollection services)
         
     // Other service registrations...
 }
-```
